@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\network\\network.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\network\\network.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\network\\network.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\network\\network.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\Constants\\Constants.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Neural Network\\Constants\\Constants.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\neuron\\neuron.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\neuron\\neuron.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\layer\\layer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\layer\\layer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\layer\\layer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\layer\\layer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\neuron\\neuron.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\neuron\\neuron.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\MNISTreader\\MNISTReader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\MNISTreader\\MNISTReader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\MNISTreader\\MNISTReader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6817504D-ADB7-4B45-BF8F-083BACF49D02}|Neural Network\\Neural Network.vcxproj|solutionrelative:Neural Network\\MNISTreader\\MNISTReader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\main.cpp",
+              "RelativeDocumentMoniker": "Neural Network\\main.cpp",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\main.cpp",
+              "RelativeToolTip": "Neural Network\\main.cpp",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAGUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-27T15:11:45.718Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "network.cpp",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\network\\network.cpp",
+              "RelativeDocumentMoniker": "Neural Network\\network\\network.cpp",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\network\\network.cpp",
+              "RelativeToolTip": "Neural Network\\network\\network.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-24T09:28:23.575Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "network.h",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\network\\network.h",
+              "RelativeDocumentMoniker": "Neural Network\\network\\network.h",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\network\\network.h",
+              "RelativeToolTip": "Neural Network\\network\\network.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-10T15:31:13.841Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "layer.h",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\layer\\layer.h",
+              "RelativeDocumentMoniker": "Neural Network\\layer\\layer.h",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\layer\\layer.h",
+              "RelativeToolTip": "Neural Network\\layer\\layer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-10-27T16:32:12.56Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "layer.cpp",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\layer\\layer.cpp",
+              "RelativeDocumentMoniker": "Neural Network\\layer\\layer.cpp",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\layer\\layer.cpp",
+              "RelativeToolTip": "Neural Network\\layer\\layer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-27T15:43:11.372Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "neuron.cpp",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\neuron\\neuron.cpp",
+              "RelativeDocumentMoniker": "Neural Network\\neuron\\neuron.cpp",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\neuron\\neuron.cpp",
+              "RelativeToolTip": "Neural Network\\neuron\\neuron.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-27T15:15:22.098Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "neuron.h",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\neuron\\neuron.h",
+              "RelativeDocumentMoniker": "Neural Network\\neuron\\neuron.h",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\neuron\\neuron.h",
+              "RelativeToolTip": "Neural Network\\neuron\\neuron.h",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-10T14:01:03.391Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Constants.h",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\Constants\\Constants.h",
+              "RelativeDocumentMoniker": "Neural Network\\Constants\\Constants.h",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\Constants\\Constants.h",
+              "RelativeToolTip": "Neural Network\\Constants\\Constants.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-10T13:18:10.625Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MNISTReader.h",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\MNISTreader\\MNISTReader.h",
+              "RelativeDocumentMoniker": "Neural Network\\MNISTreader\\MNISTReader.h",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\MNISTreader\\MNISTReader.h",
+              "RelativeToolTip": "Neural Network\\MNISTreader\\MNISTReader.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-21T16:10:57.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MNISTReader.cpp",
+              "DocumentMoniker": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\MNISTreader\\MNISTReader.cpp",
+              "RelativeDocumentMoniker": "Neural Network\\MNISTreader\\MNISTReader.cpp",
+              "ToolTip": "C:\\Users\\ToosArax\\Desktop\\my project\\NeuralNetwork\\Neural Network\\Neural Network\\MNISTreader\\MNISTReader.cpp",
+              "RelativeToolTip": "Neural Network\\MNISTreader\\MNISTReader.cpp",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAwwAsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-21T16:10:38.713Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
